@@ -11,7 +11,7 @@ This keywords tells the parser, that a new Element begins. Every element can hav
 
 In Bncl everything is case sensitive, so you're also welcome to write the whole statement in upper case. In your attribute values you can write more than one word, for example for the name attribute:
 
-    name do something
+    called do something
 
 The Bncl parser allows attribute vales with more than one word.    
 
