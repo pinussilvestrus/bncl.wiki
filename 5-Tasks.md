@@ -1,4 +1,4 @@
-## User Tasks
+## Tasks
 
 In Bncl you create a Task like a normal element. For example if you want to create a _User Task_:
 
