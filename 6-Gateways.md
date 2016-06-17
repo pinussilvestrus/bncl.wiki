@@ -19,3 +19,6 @@ And the full valid Bncl statement would be:
 
 Following bpmn gateway types are currently supported by Bncl:
 - parallelgateway
+- exclusivegateway
+- inclusivegateway
+- eventbasedgateway
