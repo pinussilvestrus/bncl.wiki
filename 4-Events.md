@@ -17,7 +17,7 @@ And the full valid Bncl statement would be:
 </definitions>
 ```
 
-Following bpmn task types are currently supported by bncl:
+Following bpmn event types are currently supported by bncl:
 
  - startevent
  - endevent
