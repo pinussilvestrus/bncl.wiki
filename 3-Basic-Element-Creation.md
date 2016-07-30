@@ -13,6 +13,6 @@ In Bncl everything is case sensitive, so you're also welcome to write the whole 
 
     called do something
 
-The Bncl parser allows attribute vales with more than one word.    
+The Bncl parser allows attribute values with more than one word. It is also possible to put an indefinite article before an element, e.g. 'with a startevent signed ... '
 
 If you're not familiar with the BPMN 2.0 syntax, please see this for inspiration: [Here](https://docs.camunda.org/manual/7.4/reference/bpmn20/) and [Here](http://www.bpmb.de/images/BPMN2_0_Poster_DE.pdf)
