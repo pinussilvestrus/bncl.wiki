@@ -1,7 +1,7 @@
 ![alt text](https://github.com/pinussilvestrus/bncl/blob/develop/logo.png)
 
 **Bncl** (binkel) ist a natural like creation language for bpmn-process-models, based on java and bpmn 2.0 xml
-Powered by Camunda's [BPMN Model API](https://github.com/camunda/camunda-bpmn-model).
+Powered by Camunda's [BPMN Model API](https://github.com/camunda/camunda-bpmn-model). It works like a **Quick Modeler** so you don't have to model the whole process.
 
 There are different ways to [compute a natural text from a business process model](https://www.tue.nl/fileadmin/content/faculteiten/win/Onderzoek/IS/1_Research/Meetings/AIS_Meetings/2014_TUE_NLinProcessModels.pdf). I tried to find a solution for writing textual descriptions about a business process and than convert it to a BPMN 2.0 model.
 
