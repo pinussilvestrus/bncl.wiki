@@ -1,4 +1,4 @@
-![alt text](https://github.com/pinussilvestrus/bncl/blob/develop/logo.png)
+![new_logo_medium](https://cloud.githubusercontent.com/assets/9433996/18318280/688eee82-7521-11e6-961b-965dc3c3992c.png)
 
 **Bncl** (binkel) ist a natural like creation language for bpmn-process-models, based on java and bpmn 2.0 xml
 Powered by Camunda's [BPMN Model API](https://github.com/camunda/camunda-bpmn-model). It works like a **Quick Modeler** so you don't have to model the whole process.
