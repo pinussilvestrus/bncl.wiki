@@ -9,4 +9,4 @@ There are different ways to [compute a natural text from a business process mode
 
 ***
 
-To execute the CLI and convert a bncl statement to bpmn, download the current [release-version](https://github.com/pinussilvestrus/bncl/releases). Or try the [web demo](https://bncl.niklaskiefer.de/) .
+To execute the CLI and convert a bncl statement to bpmn, download the current [release-version](https://github.com/pinussilvestrus/bncl/releases). Or try the [web demo](http://bncl.niklaskiefer.de/) .
